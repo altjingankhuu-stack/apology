@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry, Penguins!</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(to bottom, #a0e7e5, #b4f8c8);
+            color: #003366;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.5em;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+        .penguin {
+            width: 150px;
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .apology-button {
+            background-color: #ff6666;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: transform 0.2s;
+        }
+        .apology-button:hover {
+            transform: scale(1.1);
+        }
+        .slide {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            height: 150px;
+            margin-top: 40px;
+        }
+        .slide img {
+            width: 100px;
+            margin: 0 20px;
+            display: inline-block;
+            animation: slide 10s linear infinite;
+        }
+        @keyframes slide {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+    </style>
+</head>
+<body>
+    <h1>Dear Bilguun, 🐧</h1>
+    <p>
+        I messed up. I got carried away chatting with another man. 
+        I never meant to hurt your feelings. Please accept my heartfelt apology.
+    </p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Emperor_Penguin_Manchot_empereur.jpg" alt="Cute penguin" class="penguin">
+    <p>
+        I promise to waddle back to your heart and never stray again. <br>
+        Can we slide past this and hug it out? 💖
+    </p>
+    <button class="apology-button" onclick="alert('Thank you for forgiving me! ❤️')">Forgive me?</button>
+
+    <div class="slide">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Emperor_Penguin_Manchot_empereur.jpg" alt="Penguin">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Emperor_Penguin_Manchot_empereur.jpg" alt="Penguin">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Emperor_Penguin_Manchot_empereur.jpg" alt="Penguin">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Emperor_Penguin_Manchot_empereur.jpg" alt="Penguin">
+    </div>
+</body>
+</html>
